@@ -11,7 +11,7 @@ struct _Endereco
 	char uf[72];
 	char sigla[2];
 	char cep[8];
-	char lixo[2]; // Ao Espaço no final da linha + quebra de linha
+	char lixo[2]; 
 };
 
 int main(int argc, char**argv)
